@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PetzCare Centro Veterinário - Cuidado com Carinho</title>
+<meta name="description" content="PetzCare: Centro Veterinário de Referência. Atendimento 24h, banho e tosa, pet shop completo. Cuidado humanizado para o seu melhor amigo."/>
+<link rel="stylesheet" href="styles.css"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+
+<!-- Top Bar -->
+<div class="bg-primary text-slate-900 py-2 px-4 text-center text-sm font-bold">
+  Atendimento todos os dias – Emergência 24h
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+  <div class="flex items-center gap-2">
+    <span class="material-symbols-outlined text-primary text-4xl">pets</span>
+    <span class="text-2xl font-black tracking-tight text-slate-900 dark:text-white">PetzCare</span>
+  </div>
+  <nav class="hidden md:flex items-center gap-8">
+    <a class="font-bold hover:text-primary transition-colors" href="#inicio">Início</a>
+    <a class="font-bold hover:text-primary transition-colors" href="#servicos">Serviços</a>
+    <a class="font-bold hover:text-primary transition-colors" href="#spa">Banho &amp; Tosa</a>
+    <a class="font-bold hover:text-primary transition-colors" href="#loja">Loja Pet</a>
+    <a class="font-bold hover:text-primary transition-colors" href="#sobre">Sobre</a>
+    <a class="font-bold hover:text-primary transition-colors" href="#contato">Contato</a>
+  </nav>
+  <button id="btn-agendar-header" class="bg-primary hover:brightness-110 text-slate-900 px-6 py-2.5 rounded-xl font-bold transition-all flex items-center gap-2 shadow-lg shadow-primary/20">
+    Agendar agora
+  </button>
+</div>
+</header>
+
+<!-- Hero Section -->
+<section id="inicio" class="relative overflow-hidden pt-12 pb-20 lg:pt-24 lg:pb-32">
+<div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+  <div class="z-10">
+    <div class="inline-flex items-center gap-2 bg-primary/20 text-slate-900 px-4 py-1.5 rounded-full text-sm font-bold mb-6">
+      <span class="material-symbols-outlined text-sm">verified_user</span>
+      Centro Veterinário de Referência
+    </div>
+    <h1 class="text-5xl lg:text-7xl font-black leading-tight mb-6">
+      Cuidamos do seu pet com <span class="text-primary">carinho</span> de família
+    </h1>
+    <p class="text-lg text-slate-600 dark:text-slate-400 mb-10 max-w-xl">
+      Referência em cuidado veterinário com atendimento humanizado e infraestrutura completa para o seu melhor amigo. Tecnologia e amor unidos pela saúde animal.
+    </p>
+    <div class="flex flex-wrap gap-4">
+      <button id="btn-agendar-hero" class="bg-primary text-slate-900 px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform">Agendar consulta</button>
+      <button id="btn-whatsapp" class="bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg flex items-center gap-2 hover:bg-slate-50 transition-colors">
+        <span class="material-symbols-outlined">chat</span> WhatsApp
+      </button>
+    </div>
+    <div class="mt-12 flex items-center gap-6">
+      <div class="flex -space-x-3">
+        <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBN-swyrv3XqqMbzL8daE8xqZqZdj2gLuBEXBufTBFzpv13XSZVLPyAApyAMh_HPioHK9zsABvjRj9JDa-MtR-eZS60KpuAGGhVdZLiG4ztne5Eej3kScL841Jh6ao5nyzzFuOIiN-h1oHqlYBFLeSmHVi9evyfLIOPmqMZHVd481FC4PiwMwREtHOfa5HqA-YRAR2MXPEi5WXoObN6H2UMoBTu-YEHDEblsP0Fep-7B4LYno53hw31TDbNfQTrSTBJGEKlD_yeMODU')"></div>
+        <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB3UUi9ybhZDp8UlT3d7oZ3v2W4Nsi38VUh7jwvCnSsJvXv_mpx989ybsA_N1ug0MjSWwVWYIjEXNMkPO7sCTtDlSQ5TGOJv_JZGdglEkkOnkmuhEg-UqObVI4sc9N7gLZGkea376DoG3gYng1whZNhp4CUdjHeTAekmuY_j-Y8nUtWyY0_wcMudxeDgiHaWW-DLdzrVAjnWp-a8IfH-yR8FFXZcaYKve1oLyEYoJlLmFrWx0a3K7gWPRTIIjdQ0hazXZh0jf84ZO6Q')"></div>
+        <div class="w-12 h-12 rounded-full border-4 border-white bg-slate-200 bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsllS5oLpessZ0cepEqStrqBFF3QoCliUcCqYQ5WkGkHUqN4bAe1yn6BKwRZCAogX_G8ZVM_UIw56x_Z93G_WbPJI6lM1ORBdyb43o6vO8i7pQsOeyihNgcq0KqguSTLRAWRSRvGCqW7CJKEd1wNLscK1qWuS5guwo6etKAEXfq0zQVp15ODMZASuQpi2gsDigvZIBLFT465HP7z9-2ymcw3IQ8GDuS1GtAxNhWdN2XTj6C9_QwqWnKemIHFQjE2xUHO0pER2M2vtp')"></div>
+      </div>
+      <div>
+        <p class="font-bold text-lg">5.000+ Pets Felizes</p>
+        <div class="flex text-primary">
+          <span class="material-symbols-outlined fill-1">star</span>
+          <span class="material-symbols-outlined fill-1">star</span>
+          <span class="material-symbols-outlined fill-1">star</span>
+          <span class="material-symbols-outlined fill-1">star</span>
+          <span class="material-symbols-outlined fill-1">star</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="relative">
+    <div class="blob-shape bg-primary/30 absolute inset-0 -z-10 animate-pulse"></div>
+    <div class="blob-shape w-full aspect-square bg-cover bg-center shadow-2xl overflow-hidden" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCi_ZwS1bJjWdz8Yi1DFrOyJQGIMKnX6SG9T7KjnzcLytg9QaBsYSf4cwkM8ROPXcdqC7TBy7pI61NlR0gDwo1mSu-dWJvNRreynG6Nw6AifrwmNDlYHB_orVahusb8zKHqPUVnlZSBpcZGcBsBw7xh7ynv0dCIEr0fRtvfkPl-uDBwkB0i7ljbmDNjQJ5TFHFJeV9OyEYe_8bAmfsmXoWMe2nKsOtW5cpUr0UKDaOstUjdwnGj-oFsBKcnh2yGHQjufOd8P6a08Zhd');"></div>
+    <div class="absolute top-10 right-10 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-xl animate-bounce">
+      <span class="material-symbols-outlined text-primary text-3xl">favorite</span>
+    </div>
+    <div class="absolute bottom-10 left-0 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-xl">
+      <span class="material-symbols-outlined text-primary text-3xl">pets</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Highlights -->
+<section class="py-12 bg-white dark:bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+  <div class="bg-primary/10 p-6 rounded-xl border border-primary/20 group hover:bg-primary transition-colors cursor-default">
+    <span class="material-symbols-outlined text-4xl mb-4 group-hover:text-white">stethoscope</span>
+    <h3 class="font-bold text-lg group-hover:text-white">Atendimento veterinário</h3>
+  </div>
+  <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-xl border border-blue-100 dark:border-blue-800 group hover:bg-blue-500 transition-colors cursor-default">
+    <span class="material-symbols-outlined text-4xl mb-4 group-hover:text-white">soap</span>
+    <h3 class="font-bold text-lg group-hover:text-white">Banho &amp; tosa</h3>
+  </div>
+  <div class="bg-emerald-50 dark:bg-emerald-900/20 p-6 rounded-xl border border-emerald-100 dark:border-emerald-800 group hover:bg-emerald-500 transition-colors cursor-default">
+    <span class="material-symbols-outlined text-4xl mb-4 group-hover:text-white">shopping_bag</span>
+    <h3 class="font-bold text-lg group-hover:text-white">Loja pet</h3>
+  </div>
+  <div class="bg-purple-50 dark:bg-purple-900/20 p-6 rounded-xl border border-purple-100 dark:border-purple-800 group hover:bg-purple-500 transition-colors cursor-default">
+    <span class="material-symbols-outlined text-4xl mb-4 group-hover:text-white">calendar_month</span>
+    <h3 class="font-bold text-lg group-hover:text-white">Agendamento online</h3>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Services Grid -->
+<section id="servicos" class="py-24">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-16">
+  <h2 class="text-4xl font-black mb-4">Nossos Serviços Especializados</h2>
+  <p class="text-slate-600 max-w-2xl mx-auto italic">Tudo que seu pet precisa em um só lugar, com tecnologia de ponta e especialistas apaixonados.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+  <div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-xl hover:-translate-y-2 transition-transform">
+    <div class="h-48 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaWaEtmeRWSCpjjcxDPd_klFSyST37K8JpWcJWleKCt7vlBlE4zK_kY1OOo7iOZHqIG9SkUB3Qyn4yG67LNtnfBwHpv8VXt41O5yaRvKqUHPs_62R4jPQEbSJtPcnyfTbAeUDjww5pfHhMU29dtmXImevXW-yE0c4zjoISS7RFxMjaaCOAMOSzUvSMX0BiIHLU8J_p-QITzpw_uoH3lNYotA68E16Pk8ZZlJRNiew2HKu6PIkS0dxeIJhLssUAaJN1njcWCmbxNzEV')"></div>
+    <div class="p-8">
+      <h3 class="text-2xl font-bold mb-4">Consultas e Emergências</h3>
+      <p class="text-slate-600 dark:text-slate-400 mb-6">Pronto atendimento 24h com clínicos gerais e especialistas em diversas áreas.</p>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Diagnóstico por imagem</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Exames laboratoriais</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Cirurgias complexas</li>
+      </ul>
+      <a class="text-primary font-bold flex items-center gap-2 group" href="#">Saber mais <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+    </div>
+  </div>
+  <div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-xl hover:-translate-y-2 transition-transform">
+    <div class="h-48 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuACOvtKXmhok2JEIVkC86zZPEupEvHVtLmMlk7IUs1aAaTEVR5qRKTcPNEm37_i7L-KLZqenhvshqHvPBMSNCAsFd40xHd27QCcx6GWsaL-e-IHxFl4tTBWL6St5fHYkT61FtcQaWc6QLD_9vWBBGffzZMiLA8oSTO3cyWBJyt8CvkR2lKe1Wzgl8vE0-7wzc6LeywIxftQpEfP2ucscfZOlu1Svaux6p2ukjUNfSAGtUHvSn0DN7rgAtjZymEf6MkeGpndaRL-2WdF')"></div>
+    <div class="p-8">
+      <h3 class="text-2xl font-bold mb-4">Estética Animal</h3>
+      <p class="text-slate-600 dark:text-slate-400 mb-6">Banho, tosa higiênica e mimos especiais para deixar seu pet limpinho e cheiroso.</p>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Hidratação de pelagem</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Tosa na tesoura</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Corte de unhas e ouvidos</li>
+      </ul>
+      <a class="text-primary font-bold flex items-center gap-2 group" href="#">Saber mais <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+    </div>
+  </div>
+  <div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-xl hover:-translate-y-2 transition-transform">
+    <div class="h-48 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBD0SLMamDYdzjx_cD-7NamXKtj-vXkwrZpP0jpsTu01N3VGsD3MwGj78U_TZhyD3_NHtrbvcngBJX4MMl14-GnONHB5GLTRNvqUZsAQQProsiK3bQroztfL7ryhAFbOIqWaFRfEHIYyE6syCvtwS7MJmHmQeqwi6QUbmx3RExELLLQefWgXR_LHvv3___RYL1zFsZFeC0ChjRFVjy64XbGuH1fnA1pe8Y9xhwVDmQcrlkZXnAQ1QbIVf8B-uAHEw8M0ixBq3dyxauu')"></div>
+    <div class="p-8">
+      <h3 class="text-2xl font-bold mb-4">Pet Shop Completo</h3>
+      <p class="text-slate-600 dark:text-slate-400 mb-6">As melhores marcas de rações, acessórios e brinquedos para todas as idades.</p>
+      <ul class="space-y-3 mb-8">
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Rações terapêuticas</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Farmácia veterinária</li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span> Brinquedos educativos</li>
+      </ul>
+      <a class="text-primary font-bold flex items-center gap-2 group" href="#">Saber mais <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Why Choose Us -->
+<section id="sobre" class="py-24 bg-background-light dark:bg-slate-900">
+<div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+  <div class="w-80 h-80 md:w-[450px] md:h-[450px] rounded-full overflow-hidden border-8 border-white dark:border-slate-800 shadow-2xl mx-auto">
+    <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9Eae9Ywa0JQsZNCuLHej2QXihatvzaGhLXmLlb88NAlHOoD5OrmwZNWJkgeSiH4PpzyEyZgegSJPnpKttxke3lInORHuU9Qx1MlRl_TousFo18pbmsEeHo5_auL8OQrLJPb6liFCYcy_9qViTKA1Rw3EhBq2MhicHBKkLeLB6a4W_WMe8i3O5k484GSbFeNQBllNlWHJvAUDmTsBnlhF76uXyXu7p67OMYqbbTEW5RrPaW3ViWYulnDPPydcJG6gSGa2rReH8ZEOd')"></div>
+  </div>
+  <div class="absolute -bottom-6 -right-6 md:right-10 bg-primary p-6 rounded-2xl shadow-xl max-w-[200px]">
+    <p class="text-slate-900 font-bold text-center">Referência em Cirurgias</p>
+  </div>
+</div>
+<div>
+  <h2 class="text-4xl font-black mb-8">Por que escolher o PetzCare?</h2>
+  <div class="space-y-6">
+    <div class="flex gap-4">
+      <div class="bg-primary/20 p-3 rounded-xl h-fit"><span class="material-symbols-outlined text-primary">groups</span></div>
+      <div><h4 class="font-bold text-xl mb-1">Equipe Especializada</h4><p class="text-slate-600 dark:text-slate-400">Veterinários pós-graduados em diversas áreas para um diagnóstico preciso.</p></div>
+    </div>
+    <div class="flex gap-4">
+      <div class="bg-primary/20 p-3 rounded-xl h-fit"><span class="material-symbols-outlined text-primary">domain</span></div>
+      <div><h4 class="font-bold text-xl mb-1">Estrutura de Ponta</h4><p class="text-slate-600 dark:text-slate-400">Centro cirúrgico equipado e área de internação separada para cães e gatos.</p></div>
+    </div>
+    <div class="flex gap-4">
+      <div class="bg-primary/20 p-3 rounded-xl h-fit"><span class="material-symbols-outlined text-primary">volunteer_activism</span></div>
+      <div><h4 class="font-bold text-xl mb-1">Atendimento Humanizado</h4><p class="text-slate-600 dark:text-slate-400">Respeito e transparência em cada etapa do tratamento do seu pet.</p></div>
+    </div>
+    <div class="flex gap-4">
+      <div class="bg-primary/20 p-3 rounded-xl h-fit"><span class="material-symbols-outlined text-primary">location_on</span></div>
+      <div><h4 class="font-bold text-xl mb-1">Fácil Localização</h4><p class="text-slate-600 dark:text-slate-400">Amplo estacionamento e acessibilidade no coração da cidade.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Bath & Grooming -->
+<section id="spa" class="py-24 bg-accent-blue dark:bg-slate-900">
+<div class="max-w-7xl mx-auto px-4">
+<div class="bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-2xl grid md:grid-cols-2">
+  <div class="p-12 lg:p-20">
+    <span class="text-blue-500 font-bold tracking-widest uppercase text-sm mb-4 block">SPA DE BANHO &amp; TOSA</span>
+    <h2 class="text-4xl font-black mb-6">O momento relaxante que seu pet merece</h2>
+    <p class="text-slate-600 dark:text-slate-400 mb-8">Utilizamos apenas produtos hipoalergênicos e toalhas esterilizadas individualmente para máxima segurança.</p>
+    <div class="space-y-4 mb-10">
+      <div class="flex justify-between items-center border-b border-slate-100 dark:border-slate-700 pb-2"><span class="font-medium">Banho (Cães Pequenos)</span><span class="font-bold text-primary">R$ 45,00</span></div>
+      <div class="flex justify-between items-center border-b border-slate-100 dark:border-slate-700 pb-2"><span class="font-medium">Banho + Tosa Higiênica</span><span class="font-bold text-primary">R$ 75,00</span></div>
+      <div class="flex justify-between items-center border-b border-slate-100 dark:border-slate-700 pb-2"><span class="font-medium">Banho + Tosa Completa</span><span class="font-bold text-primary">R$ 110,00</span></div>
+      <div class="flex justify-between items-center border-b border-slate-100 dark:border-slate-700 pb-2"><span class="font-medium">Banho (Gatos)</span><span class="font-bold text-primary">R$ 60,00</span></div>
+    </div>
+    <button id="btn-agendar-spa" class="w-full bg-blue-500 text-white py-4 rounded-xl font-bold hover:bg-blue-600 transition-colors shadow-lg shadow-blue-200 dark:shadow-none">Agendar horário de Spa</button>
+  </div>
+  <div class="bg-cover bg-center min-h-[400px]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsIaAygjnpG5jnOt-XO_v4IuTD2plb9IOwFeUuBzOr4l0qJSYXoIkjo194XUjM_EdNqQ_WAFW8I9-zOzpPkcxGn8plgjp-kqRWATnxyG4nA9mpoBDV0TP04mTmVIeFtbcyKkE4ttaLrTbkjvRNUgjDTN8ZUjBrgvr92kw531M7CZ3--_R2cJ6k1p66y-gAOaScPpxcuoJR7E-57Yh8nRYBi6y-bIx53rv_X2ekHi4La0GRJeVRSiaZkRdK8dQqPRAY9YwfQWcbHv2g')"></div>
+</div>
+</div>
+</section>
+
+<!-- Pet Shop -->
+<section id="loja" class="py-24">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex justify-between items-end mb-12">
+  <div><h2 class="text-4xl font-black mb-2">Pet Shop Boutique</h2><p class="text-slate-600">Produtos selecionados para a melhor qualidade de vida.</p></div>
+  <button class="hidden md:flex items-center gap-2 font-bold text-primary hover:underline">Ver todos os produtos <span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+  <div class="group">
+    <div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-xl mb-4 relative overflow-hidden">
+      <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAUmSEURWbiXrbqbQxCw1xhTgcEs9OrY3OM9OrWqOXO87f2nieR8BTDqbfCDSQqDaNwLUQzVtw7PQUulCCKTlTcd5fXClNRDBnENxlV5J0MikFzM62P3A25Kzvz2N-c3GgLDtsZavwPCjFBRZRHihhAV6PHmD0uw39ZcJZjVRyhPrgHcagFuE_-Qv5X1ChH9zJy-rEIBtwGWx6fcmdJWm-08HbHfjjwiW8Ow4MDzze-UR-QFq7H70GEPrI1HEHgpuH83YXIUa16IVKg')"></div>
+      <div class="absolute top-2 right-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-md">-15% OFF</div>
+    </div>
+    <h4 class="font-bold mb-1">Ração Super Premium 15kg</h4><p class="text-primary font-bold">R$ 289,90</p>
+  </div>
+  <div class="group">
+    <div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-xl mb-4 relative overflow-hidden">
+      <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDCN3uDqaYSkcSzvRig2I0Ucx49PrPBwnn8QA7Iy0nMfOddnDtrLTRwdjYkTXiy_CFG5cGMcf7eCT9YbWNKudZN6-dexvp7U7FrcVNoZnsN09IPyP-aObAmcr--HqqRpqYxx86JLe52jRWgJB40z2wKMgSnk9pqk15Pz7JmQWiDsHZYCauC_Og2MnguGH5OplM3Vf3QYfi5zG7TKybnmdOax98vNDKuAq37aEmXnOhDQYm5_tzqWFcIoyPL_vkBFRdbtAr4xIJCwc-n')"></div>
+    </div>
+    <h4 class="font-bold mb-1">Cama Comfort G</h4><p class="text-primary font-bold">R$ 149,00</p>
+  </div>
+  <div class="group">
+    <div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-xl mb-4 relative overflow-hidden">
+      <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCnvt4-bwYPFFBRO9twDX_gqMJC3AJnFz2LtBLTeMqeUAJL7e5x7tLyOFVy38cbIQknGYXNm2QK0-tJFbCx4oIcNn6VVLP4lpZiaX6Xl0NkX91cbscTQ_T-PoXiBkPv8lI4nY4mxCUOtc1OVHvxxnMIUuLgoKWfm1pzGVwApdrdy-yMauenFN1--Vf9r6niakRB3VdGfFcG3cXgfQnmtgv5OE8XnH4UPRVAYdu2r8ldnp7ToN2IWPocamWAsl8gnkpYewwp39n89jbH')"></div>
+    </div>
+    <h4 class="font-bold mb-1">Brinquedo Interativo Smart</h4><p class="text-primary font-bold">R$ 42,00</p>
+  </div>
+  <div class="group">
+    <div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-xl mb-4 relative overflow-hidden">
+      <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3zMYWZKV_hPyPOkBVeuEwTAJ0Dyxlr7VwV-YYvVGxWzbwfiHOmjyCHpCWSfF6ZzO-coUfOXX9qnxfgZ6pxv2HP4dSPW26WXBtEnfogOO_jFl3EkZHDHj3J912zqOMCL6pu4vLEuNKCouwzzRU82HW7SDfN1CnlpQ55uuttcFOaui8PwY2iMsFGGpKcKRotReRb1EAgA46O02ZdBUI-7OOzOLTAnGeu8SFbYhXYs1tDWRbKbx-qf5fY41bb9l7qvhD-1SFBne4jrYw')"></div>
+    </div>
+    <h4 class="font-bold mb-1">Petisco Natural Duck</h4><p class="text-primary font-bold">R$ 18,90</p>
+  </div>
+</div>
+<button class="w-full md:hidden mt-8 border-2 border-primary text-primary py-3 rounded-xl font-bold">Ver todos os produtos</button>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-24 bg-white dark:bg-slate-900/50">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-black text-center mb-16">O que os tutores dizem</h2>
+<div class="grid md:grid-cols-3 gap-8">
+  <div class="bg-background-light dark:bg-slate-800 p-8 rounded-xl relative shadow-sm">
+    <div class="flex text-primary mb-6"><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span></div>
+    <p class="text-slate-600 dark:text-slate-400 mb-8 italic">"O melhor atendimento que já tive. Levei o Max em uma emergência e fui super bem atendida. Ele está ótimo agora!"</p>
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpmUsPMZotMrojJRAxjaOSAla_DYsN4bklQM5YiA55jifJ5N6sqOx4pdf0GQirSZzx0UIw35bdKT1JPlYv9b8v24IvTXy-8lwPyWEP97cSksPOO9kRjds5IzAfp1oRR_wMh8NF7-trPNm6bQh0muNeKLBWiIEkyp_cfP0ZlaP0tk_1u7d1IFDpjyGVXf7X8wm1j-nGi4tZi2mG_1hdtL_JQzmSw4siz1_X3rWfmR-1UegD8kOEKralm4EKtFSLsMY0VY4Opav-Cntg')"></div>
+      <div><p class="font-bold">Mariana Silva</p><p class="text-xs text-slate-500">Tutora do Max (Bulldog)</p></div>
+    </div>
+  </div>
+  <div class="bg-background-light dark:bg-slate-800 p-8 rounded-xl relative shadow-sm">
+    <div class="flex text-primary mb-6"><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span></div>
+    <p class="text-slate-600 dark:text-slate-400 mb-8 italic">"O banho e tosa é impecável. A Luna sempre volta muito cheirosa e calma. Dá pra ver que cuidam com muito amor."</p>
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2S5gPEPQe4OwAMJEoaKuikRmqEic64INNx2pPCDPJmLzlZg6VI9S7fmMJaXWgnrJdlNvGT4Fcgwc0Lm5zDaW_d9NF3XXExbUMrH9ga4RU-Uk96Gn6bRidndXbArCtnacIW3Hcxu9xArmghxSX57PTT3vIuAYSRDrRfVbShS6Nbxz-OIyVE5Fjn-vJmk1sX6w6o6PxIbzK4uQhDvuduRvoar_17tqiTtq6j-IyJDSRrAxWxXvosKTEJcNzXTczzA98v4SRiV9oZFdq')"></div>
+      <div><p class="font-bold">Ricardo Santos</p><p class="text-xs text-slate-500">Tutor da Luna (Persa)</p></div>
+    </div>
+  </div>
+  <div class="bg-background-light dark:bg-slate-800 p-8 rounded-xl relative shadow-sm">
+    <div class="flex text-primary mb-6"><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span><span class="material-symbols-outlined fill-1">star</span></div>
+    <p class="text-slate-600 dark:text-slate-400 mb-8 italic">"Equipe muito profissional e atenciosa. Recomendo de olhos fechados para qualquer procedimento veterinário."</p>
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgDLAIfvMfVEOBQAwjz9P-VqCSa0joXBVP0lf-1ab0ml7sYgzG3pj6VrjMx2_bX4Oca1P1oKhbxwBwJUcj5S_GxY5Hv7NAKJl_Ou2rxSJjCuXzWdAztwjspo8x-VU6PhjFijFvJvOiw2FOxs91PLW8HV1At0DUSvkjk14-wGtgaYUAwfeYZJ4qZWJqbvukl21iCpnnbTBW6-oaMYLpDcTwHknxIf_iWRhWzrgow9zft0icy9DvS68tzZNObukMsFJkNnc7v7wjs0qS')"></div>
+      <div><p class="font-bold">Carla Mendes</p><p class="text-xs text-slate-500">Tutora do Pipoca (SRD)</p></div>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- Final CTA -->
+<section class="py-20 px-4">
+<div class="max-w-5xl mx-auto bg-gradient-to-br from-primary to-orange-400 rounded-3xl p-12 text-center text-slate-900 overflow-hidden relative">
+<div class="relative z-10">
+  <h2 class="text-4xl md:text-5xl font-black mb-6 leading-tight">Pronto para cuidar ainda melhor do seu pet?</h2>
+  <p class="text-xl mb-10 opacity-90 max-w-2xl mx-auto">Agende uma consulta preventiva hoje mesmo e garanta muitos anos de felicidade ao lado do seu melhor amigo.</p>
+  <div class="flex flex-col md:flex-row gap-4 justify-center">
+    <button id="btn-agendar-cta" class="bg-slate-900 text-white px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-transform flex items-center justify-center gap-2 shadow-2xl">Agendar via Site</button>
+    <button id="btn-consultor" class="bg-white text-slate-900 px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-transform flex items-center justify-center gap-2">Falar com Consultor</button>
+  </div>
+</div>
+<span class="material-symbols-outlined absolute -top-10 -left-10 text-[200px] text-white/10 rotate-12">pets</span>
+<span class="material-symbols-outlined absolute -bottom-10 -right-10 text-[200px] text-white/10 -rotate-12">heart_plus</span>
+</div>
+</section>
+
+<!-- Footer -->
+<footer id="contato" class="bg-accent-teal text-slate-200">
+<div class="w-full overflow-hidden leading-none rotate-180">
+  <svg class="relative block w-full h-[60px]" preserveAspectRatio="none" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#f8f8f5"></path>
+  </svg>
+</div>
+<div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-4 gap-12">
+  <div>
+    <div class="flex items-center gap-2 mb-6"><span class="material-symbols-outlined text-primary text-4xl">pets</span><span class="text-2xl font-black tracking-tight text-white">PetzCare</span></div>
+    <p class="text-slate-400 mb-6">Sua clínica de confiança para todos os momentos. Amor, técnica e dedicação exclusiva ao seu pet.</p>
+    <div class="flex gap-4">
+      <a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+      <a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+      <a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="material-symbols-outlined text-sm">chat_bubble</span></a>
+    </div>
+  </div>
+  <div>
+    <h4 class="text-white font-bold text-lg mb-6">Links Rápidos</h4>
+    <ul class="space-y-4">
+      <li><a class="hover:text-primary transition-colors" href="#">Agendamento</a></li>
+      <li><a class="hover:text-primary transition-colors" href="#">Serviços Médicos</a></li>
+      <li><a class="hover:text-primary transition-colors" href="#">Banho &amp; Tosa</a></li>
+      <li><a class="hover:text-primary transition-colors" href="#">Loja Online</a></li>
+      <li><a class="hover:text-primary transition-colors" href="#">Política de Privacidade</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4 class="text-white font-bold text-lg mb-6">Contato</h4>
+    <ul class="space-y-4">
+      <li class="flex items-start gap-3"><span class="material-symbols-outlined text-primary">location_on</span><span>Av. Principal, 1000 - Centro, São Paulo/SP</span></li>
+      <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">call</span><span>(11) 4002-8922</span></li>
+      <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">mail</span><span>contato@petzcare.com.br</span></li>
+    </ul>
+  </div>
+  <div>
+    <h4 class="text-white font-bold text-lg mb-6">Nossa Localização</h4>
+    <div class="rounded-xl overflow-hidden grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all cursor-pointer">
+      <img class="w-full h-40 object-cover" alt="Mapa da localização da clínica em São Paulo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1t48TuoC2JWz0oz-DtyUb3QCQIdwCquhwSdxP_n5-ioqEhNAn4liPJKy6wMGWt7F4HX88iXbVVed_RhIXujrN1G9IlXzZ5lfdW__8obJkHXtuQCLUCApDupg7AkaSF5qGpzpRSJ8RzYJJ4mhThcNsg3emLqxPFQEMdhaMr1VhZkWGskxnqKTtjFGY_Unl7Vkr-O2q8tqPe0Fw9cGn-abtKLZFqEd7aK8lKkCzH6wUYDgB8OU4hUheMmav53wKYAbRUIkgxx0-mnqd"/>
+    </div>
+  </div>
+</div>
+<div class="border-t border-white/5 py-8 text-center text-sm text-slate-500">© 2024 PetzCare Centro Veterinário. Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
